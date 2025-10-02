@@ -1,0 +1,9 @@
+# @package checkpoints
+# NOTE: you can optionally fill in checkpoint paths here, if testing with many checkpoints, and then refer to them in esnr.py
+"task_1":
+  "model1": ["..."]
+  "model2": ["..."]
+"task_2":
+  "model1": ["..."]
+  "model2": ["..."]
+# etc.

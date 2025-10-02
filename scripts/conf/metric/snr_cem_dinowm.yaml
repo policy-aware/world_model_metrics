@@ -1,0 +1,7 @@
+_target_: utils.snr_cem_dinowm.esnr
+_recursive_: false
+objective:
+  _target_: external.dino_wm.planning.objectives.create_objective_fn
+  alpha: 0
+  base: 2 # coeff base for weighting all frames. Only applies when mode == 'all'
+  mode: last

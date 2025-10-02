@@ -1,0 +1,24 @@
+defaults:
+    - metric: snr_fog_tdmpc2
+    - model: tdmpc2
+    - checkpoints: placeholder
+
+device: cuda:0
+
+horizon: 3
+num_env_seeds: 1000
+num_grad_samples: 100
+
+# online planning params
+num_samples: 100
+topk: 30  # if None, no topk is used
+
+# make sure this is aligned with whatever the metric analysis function returns
+metric_names: ["pi_snr", "pi_var", "pi_mu"]
+
+# convenience
+dir_name: results
+
+hydra:
+  run:
+    dir: ${dir_name}
